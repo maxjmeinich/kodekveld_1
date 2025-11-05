@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --gradient: radial-gradient(circle at 20% 20%, #1e293b, #0f172a 60%); }
+body { background: var(--gradient); }
+
+/* Smooth scrollbar for dark mode */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0f172a; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 5px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+input, button { transition: background-color .15s, border-color .15s, box-shadow .15s; }
